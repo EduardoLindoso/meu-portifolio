@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formulário de Cadastro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Crie sua conta</h1>
+
+        <p class="subtitle">
+            Preencha os campos abaixo para realizar seu cadastro.
+        </p>
+
+        <form action="#" method="post">
+
+            <!-- Nome -->
+            <div class="form-group">
+                <label for="nome">Nome completo</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome completo"
+                    required
+                >
+            </div>
+
+            <!-- E-mail -->
+            <div class="form-group">
+                <label for="email">E-mail</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="seuemail@exemplo.com"
+                    required
+                >
+            </div>
+
+            <!-- Telefone -->
+            <div class="form-group">
+                <label for="telefone">Telefone</label>
+
+                <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    placeholder="(99) 99999-9999"
+                    required
+                >
+            </div>
+
+            <!-- Senha -->
+            <div class="form-group">
+                <label for="senha">Senha</label>
+
+                <input
+                    type="password"
+                    id="senha"
+                    name="senha"
+                    placeholder="Mínimo de 8 caracteres"
+                    minlength="8"
+                    required
+                >
+            </div>
+
+            <!-- Select -->
+            <div class="form-group">
+                <label for="interesse">Área de interesse</label>
+
+                <select id="interesse" name="interesse" required>
+
+                    <option value="" disabled selected>
+                        Selecione uma opção
+                    </option>
+
+                    <option value="desenvolvimento">
+                        Desenvolvimento Web
+                    </option>
+
+                    <option value="design">
+                        Design
+                    </option>
+
+                    <option value="tecnologia">
+                        Tecnologia
+                    </option>
+
+                    <option value="outros">
+                        Outros
+                    </option>
+
+                </select>
+            </div>
+
+            <!-- Textarea -->
+            <div class="form-group">
+                <label for="mensagem">Sobre você</label>
+
+                <textarea
+                    id="mensagem"
+                    name="mensagem"
+                    placeholder="Conte um pouco sobre você..."
+                    rows="4"
+                    required
+                ></textarea>
+            </div>
+
+            <!-- Botão -->
+            <button type="submit">
+                Cadastrar
+            </button>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
