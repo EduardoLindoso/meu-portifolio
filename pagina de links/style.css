@@ -1,0 +1,147 @@
+/* VARIÁVEIS CSS */
+:root {
+    --cor-fundo: #101827;
+    --cor-cartao: #1e293b;
+    --cor-destaque: #38bdf8;
+    --cor-texto: #ffffff;
+    --cor-texto-secundario: #cbd5e1;
+    --cor-borda: #334155;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 20px;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+    width: 100%;
+    max-width: 420px;
+
+    background-color: var(--cor-cartao);
+
+    padding: 35px 25px;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* PERFIL */
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.profile-image {
+    width: 110px;
+    height: 110px;
+
+    border-radius: 50%;
+    border: 3px solid var(--cor-destaque);
+
+    object-fit: cover;
+}
+
+.profile h1 {
+    font-size: 25px;
+}
+
+.profile p {
+    color: var(--cor-texto-secundario);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* LINKS */
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.links a {
+    display: block;
+
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+
+    text-align: center;
+    text-decoration: none;
+
+    padding: 16px;
+    border-radius: 12px;
+
+    border: 1px solid var(--cor-borda);
+
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.links a:hover {
+    background-color: var(--cor-destaque);
+    color: var(--cor-fundo);
+
+    transform: translateY(-3px);
+    border-color: var(--cor-destaque);
+}
+
+/* FOCO PELO TECLADO */
+.links a:focus-visible {
+    outline: 3px solid var(--cor-destaque);
+    outline-offset: 4px;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    margin-top: 30px;
+
+    color: var(--cor-texto-secundario);
+    font-size: 12px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 480px) {
+
+    body {
+        padding: 20px 15px;
+    }
+
+    .container {
+        padding: 30px 20px;
+    }
+
+    .profile h1 {
+        font-size: 22px;
+    }
+
+    .links a {
+        padding: 15px;
+    }
+
+}
