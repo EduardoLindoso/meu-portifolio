@@ -20,7 +20,7 @@
             Preencha os campos abaixo para realizar seu cadastro.
         </p>
 
-        <form action="#" method="post">
+        <form method="dialog">
 
             <!-- Nome -->
             <div class="form-group">
@@ -30,6 +30,7 @@
                     type="text"
                     id="nome"
                     name="nome"
+                    autocomplete="name"
                     placeholder="Digite seu nome completo"
                     required
                 >
@@ -43,6 +44,7 @@
                     type="email"
                     id="email"
                     name="email"
+                    autocomplete="email"
                     placeholder="seuemail@exemplo.com"
                     required
                 >
@@ -56,6 +58,7 @@
                     type="tel"
                     id="telefone"
                     name="telefone"
+                    autocomplete="tel"
                     placeholder="(99) 99999-9999"
                     required
                 >
@@ -69,6 +72,7 @@
                     type="password"
                     id="senha"
                     name="senha"
+                    autocomplete="new-password"
                     placeholder="Mínimo de 8 caracteres"
                     minlength="8"
                     required
